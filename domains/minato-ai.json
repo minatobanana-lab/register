@@ -1,0 +1,12 @@
+{
+  "owner":{
+    "username": "minatobanana-lab",
+    "email": "minato.banana@gmail.com"
+  },
+  "record": {
+    "NS": [
+      "anita.ns.cloudflare.com",
+      "doug.ns.cloudflare.com"
+    ]
+  }
+}
